@@ -1,0 +1,1 @@
+C:/altera_pro/25.3.1/questa_fse/win64/VisualizerRls/bin/viscom.exe -nolock -quiet -jmem_size 1179648 work.decoder_tb -o decoder_tb_opt

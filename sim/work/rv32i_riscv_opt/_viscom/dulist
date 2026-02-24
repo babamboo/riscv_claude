@@ -1,0 +1,7 @@
+1 7 decoder 4 fast 39 C:/Users/Takemura/risc_v_rv32i/sim/work 0 0 131072 0 460 0
+2 7 regfile 4 fast 39 C:/Users/Takemura/risc_v_rv32i/sim/work 0 0 0 0 108 0
+2 3 alu 4 fast 39 C:/Users/Takemura/risc_v_rv32i/sim/work 0 0 0 0 102 0
+2 13 pipeline_regs 4 fast 39 C:/Users/Takemura/risc_v_rv32i/sim/work 0 0 131072 0 537 0
+2 11 hazard_unit 4 fast 39 C:/Users/Takemura/risc_v_rv32i/sim/work 0 0 0 0 141 0
+1 9 rv32i_top 4 fast 39 C:/Users/Takemura/risc_v_rv32i/sim/work 0 0 393216 0 1944 0
+1 12 rv32i_top_tb 4 fast 39 C:/Users/Takemura/risc_v_rv32i/sim/work 0 0 393216 0 2299 0

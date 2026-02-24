@@ -1,0 +1,5 @@
+__design_bin_path=C:/Users/Takemura/risc_v_rv32i/sim
+incr_run_version=32770
+incr_partial_run_stats=2:2
+incr_no_change_stats=0:0
+opt_data_elab=C:/Users/Takemura/risc_v_rv32i/sim/work/pipeline_regs_tb_opt

@@ -1,0 +1,1 @@
+C:/altera_pro/25.3.1/questa_fse/win64/VisualizerRls/bin/viscom.exe -nolock -quiet -jmem_size 934320 work.regfile_tb -o regfile_tb_opt

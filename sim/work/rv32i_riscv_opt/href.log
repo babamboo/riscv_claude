@@ -1,0 +1,6 @@
+BEGIN 1:regfile:fast:work
+    regs_r :  1:rv32i_top_tb:fast:work
+END 
+BEGIN 1:pipeline_regs:fast:work
+    ifid_instr_r :  1:rv32i_top_tb:fast:work
+END 

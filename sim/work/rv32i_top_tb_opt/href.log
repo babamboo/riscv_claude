@@ -1,0 +1,3 @@
+BEGIN 1:regfile:fast:work
+    regs_r :  1:rv32i_top_tb:fast:work
+END 

@@ -1,0 +1,453 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f vlog 2025.2 2025.05, May 31 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dC:/Users/Takemura/risc_v_rv32i/sim
+valu
+Z2 2../rtl/alu.sv|../rtl/decoder.sv|../rtl/hazard_unit.sv|../rtl/pipeline_regs.sv|../rtl/regfile.sv|../rtl/rv32i_top.sv|../tb/integration/rv32i_top_tb.sv
+Z3 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
+Z4 !s110 1771864858
+!i10b 1
+!s100 ifNClLNT_S_7HM`XI8HQC0
+IzTi`dm^_>i0QLzcmCU5E12
+S1
+R1
+w1771821375
+8../rtl/alu.sv
+F../rtl/alu.sv
+!i122 45
+L0 6 53
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 OL;L;2025.2;82
+r1
+!s85 0
+31
+Z7 !s108 1771864858.000000
+Z8 !s107 ../tb/integration/rv32i_top_tb.sv|../rtl/rv32i_top.sv|../rtl/regfile.sv|../rtl/pipeline_regs.sv|../rtl/hazard_unit.sv|../rtl/decoder.sv|../rtl/alu.sv|
+Z9 !s90 -sv|+define+RISCV_TEST|../rtl/alu.sv|../rtl/decoder.sv|../rtl/hazard_unit.sv|../rtl/pipeline_regs.sv|../rtl/regfile.sv|../rtl/rv32i_top.sv|../tb/integration/rv32i_top_tb.sv|
+!i113 0
+Z10 o-sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z11 !s92 -sv +define+RISCV_TEST -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z12 tCvgOpt 0 defaultOptions 1085333592
+valu_tb
+2../tb/unit/alu_tb.sv
+R3
+!s110 1771821884
+!i10b 1
+!s100 nEO:LM40T2Hl^6dg2:?<o1
+IO72o[?0?c:g2DI5G2lS<f0
+S1
+R1
+w1771821428
+8../tb/unit/alu_tb.sv
+F../tb/unit/alu_tb.sv
+!i122 9
+L0 8 232
+R5
+R6
+r1
+!s85 0
+31
+!s108 1771821884.000000
+!s107 ../tb/unit/alu_tb.sv|
+!s90 -sv|../tb/unit/alu_tb.sv|
+!i113 0
+R10
+R12
+Talu_tb_opt
+!i145 1
+!i144 0
+!s110 1771821902
+V3GzYKjFM?=`ei[4;UW?^V2
+04 6 4 work alu_tb fast 0
+R0
+Z13 !s12f OEM100
+Z14 !s12b OEM100
+Z15 !s124 OEM10U2 
+Z16 !s135 nogc
+o
+Z17 tCvgOpt 0 defaultOptions 1107585188
+nalu_tb_opt
+Z18 OL;O;2025.2;82
+R1
+vdecoder
+R2
+R3
+R4
+!i10b 1
+!s100 []3e;c7VgJ?JKB=nFG`zz2
+IjnggoPlL5GNWe?:a^`>2z3
+S1
+R1
+w1771864682
+8../rtl/decoder.sv
+F../rtl/decoder.sv
+!i122 45
+L0 6 309
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+vdecoder_tb
+2../rtl/decoder.sv|../tb/unit/decoder_tb.sv
+R3
+Z19 !s110 1771864750
+!i10b 1
+!s100 Fg=a:mAgcETHiBXcW[[<_0
+IeH0]c82=>cXmFja7ZV[nz1
+S1
+R1
+w1771864566
+8../tb/unit/decoder_tb.sv
+F../tb/unit/decoder_tb.sv
+!i122 40
+L0 8 711
+R5
+R6
+r1
+!s85 0
+31
+!s108 1771864750.000000
+!s107 ../tb/unit/decoder_tb.sv|../rtl/decoder.sv|
+!s90 -sv|../rtl/decoder.sv|../tb/unit/decoder_tb.sv|
+!i113 0
+R10
+R12
+Tdecoder_tb_opt
+!i145 1
+!i144 0
+R19
+VmDZ?1^VJHjN7O8m?hOE=X1
+04 10 4 work decoder_tb fast 0
+R0
+R13
+R14
+R15
+R16
+o
+R17
+ndecoder_tb_opt
+R18
+R1
+vhazard_unit
+R2
+R3
+R4
+!i10b 1
+!s100 G[>=06:z<XJD_FZ[kN9X;2
+I:QNiITGnGoMEe3UGWL0iR2
+S1
+R1
+w1771835747
+8../rtl/hazard_unit.sv
+F../rtl/hazard_unit.sv
+!i122 45
+L0 12 89
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+vhazard_unit_tb
+2../rtl/hazard_unit.sv|../rtl/decoder.sv|../tb/unit/hazard_unit_tb.sv
+R3
+!s110 1771864701
+!i10b 1
+!s100 gV2JQUU_oe=1DMnNA7zf13
+IE7Wa`G4_J8?o>UlEB^2J[2
+S1
+R1
+w1771864581
+8../tb/unit/hazard_unit_tb.sv
+F../tb/unit/hazard_unit_tb.sv
+!i122 35
+L0 10 408
+R5
+R6
+r1
+!s85 0
+31
+!s108 1771864701.000000
+!s107 ../tb/unit/hazard_unit_tb.sv|../rtl/decoder.sv|../rtl/hazard_unit.sv|
+!s90 -sv|../rtl/hazard_unit.sv|../rtl/decoder.sv|../tb/unit/hazard_unit_tb.sv|
+!i113 0
+R10
+R12
+Thazard_unit_tb_opt
+!i145 1
+!i144 0
+!s110 1771864719
+VMmIKn]CNbW^K43VSEd<JA3
+04 14 4 work hazard_unit_tb fast 0
+R0
+R13
+R14
+R15
+R16
+o
+R17
+nhazard_unit_tb_opt
+R18
+R1
+vpipeline_regs
+R2
+R3
+R4
+!i10b 1
+!s100 DC1V_iN8@0K]4^UoFoBRB2
+ILZm[B;eMWU`TGmL<IiHN:2
+S1
+R1
+w1771861480
+8../rtl/pipeline_regs.sv
+F../rtl/pipeline_regs.sv
+!i122 45
+L0 12 300
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+vpipeline_regs_tb
+2../rtl/pipeline_regs.sv|../tb/unit/pipeline_regs_tb.sv
+R3
+!s110 1771864703
+!i10b 1
+!s100 WJ@2kR]d`I=<_hXb9_[Pc1
+I4@aEEKGM_O2_<BGSknk?83
+S1
+R1
+w1771864604
+8../tb/unit/pipeline_regs_tb.sv
+F../tb/unit/pipeline_regs_tb.sv
+!i122 36
+L0 8 605
+R5
+R6
+r1
+!s85 0
+31
+!s108 1771864703.000000
+!s107 ../tb/unit/pipeline_regs_tb.sv|../rtl/pipeline_regs.sv|
+!s90 -sv|../rtl/pipeline_regs.sv|../tb/unit/pipeline_regs_tb.sv|
+!i113 0
+R10
+R12
+Tpipeline_regs_tb_opt
+!i145 1
+!i144 0
+!s110 1771864722
+V_FK_H[f0CIBBYBZi?cl9;0
+04 16 4 work pipeline_regs_tb fast 0
+R0
+R13
+R14
+R15
+R16
+o
+R17
+npipeline_regs_tb_opt
+R18
+R1
+vregfile
+R2
+R3
+R4
+!i10b 1
+!s100 2QRNfjDCR]z;1o`^:K@ze2
+ITWhEFhb3<51H2A1nhPK5N1
+S1
+R1
+w1771827353
+8../rtl/regfile.sv
+F../rtl/regfile.sv
+!i122 45
+L0 6 58
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+vregfile_tb
+2../rtl/regfile.sv|../tb/unit/regfile_tb.sv
+R3
+Z20 !s110 1771864838
+!i10b 1
+!s100 8ioEU_ee=l6FEmbiUKghb3
+ILJm_fK8YS=e7GD:Wljz]A3
+S1
+R1
+w1771864780
+8../tb/unit/regfile_tb.sv
+F../tb/unit/regfile_tb.sv
+!i122 44
+L0 8 324
+R5
+R6
+r1
+!s85 0
+31
+!s108 1771864838.000000
+!s107 ../tb/unit/regfile_tb.sv|../rtl/regfile.sv|
+!s90 -sv|../rtl/regfile.sv|../tb/unit/regfile_tb.sv|
+!i113 0
+R10
+R12
+Tregfile_tb_opt
+!i145 1
+!i144 0
+R20
+VD<MaFS:[7=lJ;<==QCE491
+04 10 4 work regfile_tb fast 0
+R0
+R13
+R14
+R15
+R16
+o
+R17
+nregfile_tb_opt
+R18
+R1
+Trv32i_riscv_opt
+!i145 1
+!i144 0
+!s110 1771864859
+ViX;SoE2H6EUK9aBjgT]W:0
+Z21 04 12 4 work rv32i_top_tb fast 0
+R0
+R13
+R14
+Z22 !s124 OEM10U7 
+R16
+o
+R17
+nrv32i_riscv_opt
+R18
+vrv32i_top
+R2
+R3
+R4
+!i10b 1
+!s100 GWghXBTaFo34MEDR5OhJ>2
+I93gWd@FBNcIG<oYKdFh7O0
+S1
+R1
+w1771864631
+8../rtl/rv32i_top.sv
+F../rtl/rv32i_top.sv
+!i122 45
+L0 5 547
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+vrv32i_top_tb
+R2
+R3
+R4
+!i10b 1
+!s100 K5YijgO<@[QT4ORb994=K1
+If[JETc=:OLLX7YcjJcTUY3
+S1
+R1
+w1771864677
+8../tb/integration/rv32i_top_tb.sv
+F../tb/integration/rv32i_top_tb.sv
+!i122 45
+L0 12 591
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+Trv32i_top_tb_opt
+!i145 1
+!i144 0
+!s110 1771864752
+Vd_imc=MR<1V1A6]68WTSD3
+R21
+R0
+R13
+R14
+R22
+R16
+o
+R17
+nrv32i_top_tb_opt
+R18
+R1
